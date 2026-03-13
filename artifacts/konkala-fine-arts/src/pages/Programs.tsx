@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
 import { Link } from "react-router-dom"
 import { AnimatedSection } from "@/components/home/AnimatedSection"
-import { Palette, Music, Waves, Flame, PenTool, CheckCircle2, ArrowRight } from "lucide-react"
+import { Palette, Music, Flame, PenTool, CheckCircle2, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const programs = [
@@ -64,26 +64,6 @@ const programs = [
     duration: "Monthly modules with rolling admissions",
     image: "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=900&auto=format&fit=crop",
     accent: "bg-blue-50 border-blue-200",
-  },
-  {
-    id: "dance",
-    title: "Dance",
-    icon: Waves,
-    tagline: "Grace, rhythm and expression",
-    desc: "Our classical dance program immerses students in the profound traditions of Bharatanatyam and Kuchipudi — two of India's greatest art forms. We teach not just steps and poses, but the philosophy, history and expressive depth of each tradition.",
-    details: [
-      "Adavus — fundamental footwork patterns",
-      "Abhinaya — facial expression and emotion",
-      "Jathis and Korvais — rhythmic sequences",
-      "Varnam — the centrepiece classical piece",
-      "Padam and Javali — expressive compositions",
-      "Stage craft, costume and makeup guidance",
-    ],
-    outcomes: "Students work towards their Arangetram (debut solo performance), a milestone celebration of years of dedicated training.",
-    levels: ["Junior (ages 4-10)", "Beginner", "Intermediate", "Senior / Arangetram"],
-    duration: "Annual curriculum with semester evaluations",
-    image: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=900&auto=format&fit=crop",
-    accent: "bg-rose-50 border-rose-200",
   },
   {
     id: "pottery",

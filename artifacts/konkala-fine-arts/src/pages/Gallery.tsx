@@ -5,26 +5,26 @@ import { AnimatedSection } from "@/components/home/AnimatedSection"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, X } from "lucide-react"
 
-const categories = ["All", "Paintings", "Sketches", "Music Sessions", "Dance Performances", "Workshops", "Pottery"]
+const categories = ["All", "Paintings", "Sketches", "Music Sessions", "Workshops", "Pottery"]
 
 const galleryImages = [
   { id: 1, cat: "Paintings", title: "Floral Abundance", url: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=900" },
-  { id: 2, cat: "Dance Performances", title: "Classical Stage", url: "https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?q=80&w=900" },
+  { id: 2, cat: "Pottery", title: "Wheel Throwing", url: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=900" },
   { id: 3, cat: "Music Sessions", title: "Guitar Practice", url: "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=900" },
   { id: 4, cat: "Paintings", title: "Acrylic Colour Play", url: "https://images.unsplash.com/photo-1549289524-06cf8837ace5?q=80&w=900" },
   { id: 5, cat: "Sketches", title: "Portrait Study", url: "https://images.unsplash.com/photo-1568526381923-caf3fd520382?q=80&w=900" },
-  { id: 6, cat: "Dance Performances", title: "Bharatanatyam Recital", url: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=900" },
+  { id: 6, cat: "Pottery", title: "Hand Building", url: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=900" },
   { id: 7, cat: "Music Sessions", title: "Violin Class", url: "https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=900" },
   { id: 8, cat: "Paintings", title: "Abstract Emotions", url: "https://images.unsplash.com/photo-1541961017774-22349e4a1262?q=80&w=900" },
   { id: 9, cat: "Workshops", title: "Weekend Watercolour", url: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=900" },
-  { id: 10, cat: "Pottery", title: "Wheel Throwing", url: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=900" },
+  { id: 10, cat: "Pottery", title: "Glazed Ceramics", url: "https://images.unsplash.com/photo-1572965733684-e8d5a2a1f5de?q=80&w=900" },
   { id: 11, cat: "Sketches", title: "Still Life Sketch", url: "https://images.unsplash.com/photo-1494952673659-d2a26ea5c03a?q=80&w=900" },
   { id: 12, cat: "Music Sessions", title: "Keyboard Lesson", url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=900" },
   { id: 13, cat: "Paintings", title: "Watercolour Landscape", url: "https://images.unsplash.com/photo-1554188248-986adbb73be4?q=80&w=900" },
   { id: 14, cat: "Workshops", title: "Kids Art Camp", url: "https://images.unsplash.com/photo-1497486751825-1233686d5d80?q=80&w=900" },
-  { id: 15, cat: "Dance Performances", title: "Group Performance", url: "https://images.unsplash.com/photo-1533147670608-2a2f9776d3ac?q=80&w=900" },
-  { id: 16, cat: "Pottery", title: "Hand Building", url: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=900" },
-  { id: 17, cat: "Sketches", title: "Figure Drawing", url: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=900" },
+  { id: 15, cat: "Pottery", title: "Clay Sculpture", url: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=900" },
+  { id: 16, cat: "Sketches", title: "Charcoal Study", url: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=900" },
+  { id: 17, cat: "Workshops", title: "Sketching Bootcamp", url: "https://images.unsplash.com/photo-1503945438517-f65904a52ce6?q=80&w=900" },
   { id: 18, cat: "Paintings", title: "Oil Portrait", url: "https://images.unsplash.com/photo-1569070524064-bf2847c3ad05?q=80&w=900" },
 ]
 

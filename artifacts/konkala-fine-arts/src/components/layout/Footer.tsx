@@ -66,7 +66,6 @@ export function Footer() {
               'Carnatic Vocal',
               'Guitar & Violin',
               'Keyboard & Piano',
-              'Classical Dance',
               'Pottery & Sculpture',
             ].map((item) => (
               <li key={item}>

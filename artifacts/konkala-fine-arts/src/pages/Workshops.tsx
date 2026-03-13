@@ -93,10 +93,10 @@ const pastEvents = [
     img: "https://images.unsplash.com/photo-1541961017774-22349e4a1262?q=80&w=600",
   },
   {
-    title: "Annual Dance Arangetram 2025",
+    title: "Pottery Exhibition 2025",
     date: "October 2025",
-    desc: "8 senior dance students performed their debut solo recitals before a 400-strong audience.",
-    img: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=600",
+    desc: "Students displayed 150+ handcrafted ceramic pieces at the annual pottery showcase, drawing collectors and art lovers.",
+    img: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=600",
   },
 ]
 

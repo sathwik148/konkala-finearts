@@ -28,8 +28,8 @@ const team = [
   },
   {
     name: "Ramesh Varma",
-    role: "Classical Dance Faculty",
-    bio: "National-level Bharatanatyam performer and choreographer with over 500 stage performances, Ramesh brings discipline and artistry to every class.",
+    role: "Head of Pottery & Sculpture",
+    bio: "A ceramic artist with over 15 years of studio practice, Ramesh transforms raw clay into breathtaking works and brings that same transformative energy to every class.",
     img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop"
   },
   {
@@ -211,7 +211,7 @@ export default function About() {
               <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=600" alt="Students" className="rounded-2xl shadow-lg w-full aspect-square object-cover" />
               <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?q=80&w=600" alt="Art class" className="rounded-2xl shadow-lg w-full aspect-square object-cover mt-8" />
               <img src="https://images.unsplash.com/photo-1545987796-200677ee1011?q=80&w=600" alt="Music class" className="rounded-2xl shadow-lg w-full aspect-square object-cover -mt-4" />
-              <img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?q=80&w=600" alt="Dance" className="rounded-2xl shadow-lg w-full aspect-square object-cover mt-4" />
+              <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&w=600" alt="Pottery" className="rounded-2xl shadow-lg w-full aspect-square object-cover mt-4" />
             </div>
           </div>
           <div className="order-1 md:order-2 space-y-6">
@@ -226,7 +226,7 @@ export default function About() {
               We run free art and music workshops in government schools across Madhapur, believing that access to creative education should never be limited by circumstance.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Our alumni have gone on to study at leading arts institutions across India and abroad, and several have become professional performers, designers and art educators themselves.
+              Our alumni have gone on to study at leading arts institutions across India and abroad, and several have become professional painters, musicians, ceramic artists and art educators.
             </p>
             <Link to="/admissions">
               <Button className="rounded-full gap-2 h-12 px-7 mt-2">

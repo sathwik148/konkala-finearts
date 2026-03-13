@@ -159,8 +159,8 @@ export default function Admissions() {
                 "Teens and young adults finding their creative identity",
                 "Working professionals seeking a meaningful hobby",
                 "Seniors and retirees — never too late to begin",
-                "Students preparing for board or diploma exams",
-                "Performers wanting to refine and elevate their craft",
+                "Students preparing for music board or diploma exams",
+                "Artists wanting to refine and elevate their craft",
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-3">
                   <CheckCircle2 className="text-primary shrink-0 mt-0.5" size={18} />
@@ -312,7 +312,6 @@ export default function Admissions() {
                           <SelectItem value="keyboard">Keyboard / Piano</SelectItem>
                           <SelectItem value="violin">Violin</SelectItem>
                           <SelectItem value="flute">Flute</SelectItem>
-                          <SelectItem value="dance">Classical Dance (Bharatanatyam / Kuchipudi)</SelectItem>
                           <SelectItem value="pottery">Pottery & Sculpture</SelectItem>
                         </SelectContent>
                       </Select>

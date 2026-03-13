@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { motion } from "framer-motion"
-import { ArrowRight, Star, Palette, Music, Waves, CheckCircle2, Users, Award, Clock, Quote } from "lucide-react"
+import { ArrowRight, Star, Palette, Music, CheckCircle2, Users, Award, Clock, Quote } from "lucide-react"
 import { HeroParticleCanvas } from "@/components/home/HeroParticleCanvas"
 import { AnimatedSection } from "@/components/home/AnimatedSection"
 import { Button } from "@/components/ui/button"
@@ -29,14 +29,6 @@ const programs = [
     border: "border-blue-200",
     img: "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=500&auto=format&fit=crop"
   },
-  {
-    title: "Classical Dance",
-    icon: Waves,
-    desc: "Bharatanatyam & Kuchipudi with emphasis on rhythm, expression and grace.",
-    color: "from-rose-50 to-pink-50",
-    border: "border-rose-200",
-    img: "https://images.unsplash.com/photo-1518834107812-67b0b7c58434?q=80&w=500&auto=format&fit=crop"
-  },
 ]
 
 const testimonials = [
@@ -53,9 +45,9 @@ const testimonials = [
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop"
   },
   {
-    quote: "The dance training here is exceptional. My daughter won first place at the state-level Bharatanatyam competition after just 18 months of training.",
+    quote: "My son joined the pottery class on a whim and it's become the highlight of his week. The patience and skill of the instructors is remarkable.",
     name: "Meena Reddy",
-    role: "Dance Student's Parent",
+    role: "Pottery Student's Parent",
     avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop"
   },
 ]
@@ -117,7 +109,7 @@ export default function Home() {
             transition={{ duration: 1, delay: 0.65 }}
             className="max-w-2xl mx-auto text-lg md:text-xl text-white/70 mb-10 leading-relaxed"
           >
-            Konkala Fine Arts is Hyderabad's premier academy for Fine Arts, Classical Music and Dance — nurturing creative souls since 2013.
+            Konkala Fine Arts is Hyderabad's premier academy for Fine Arts, Classical Music and Pottery — nurturing creative souls since 2013.
           </motion.p>
 
           <motion.div
@@ -132,7 +124,7 @@ export default function Home() {
               </Button>
             </Link>
             <Link to="/admissions">
-              <Button variant="outline" size="lg" className="rounded-full w-full sm:w-auto h-14 px-10 border-white/30 text-white hover:bg-white hover:text-secondary backdrop-blur-sm">
+              <Button variant="outline" size="lg" className="rounded-full w-full sm:w-auto h-14 px-10 border-black bg-black text-white hover:bg-black/80 backdrop-blur-sm">
                 Apply Now <ArrowRight size={16} className="ml-2" />
               </Button>
             </Link>
@@ -204,7 +196,7 @@ export default function Home() {
               Established in 2013 in the heart of Madhapur, Hyderabad, Konkala Fine Arts was born from a simple belief — that every person carries an artist within. We exist to awaken that artist.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              From a single painting class of 15 students, we have grown into a full creative academy offering over 12 disciplines in Fine Arts, Music, Dance and Pottery — touching over 1000 lives.
+              From a single painting class of 15 students, we have grown into a full creative academy offering disciplines in Fine Arts, Music and Pottery — touching over 1000 lives.
             </p>
             <ul className="space-y-3 pt-2">
               {[
@@ -269,7 +261,7 @@ export default function Home() {
 
           {/* More program chips */}
           <div className="mt-10 flex flex-wrap gap-3 justify-center">
-            {['Watercolour', 'Carnatic Vocal', 'Flute', 'Violin', 'Pottery', 'Kuchipudi', 'Keyboard', 'Piano', 'Guitar'].map((tag) => (
+            {['Watercolour', 'Carnatic Vocal', 'Flute', 'Violin', 'Pottery', 'Keyboard', 'Piano', 'Guitar', 'Clay Sculpture'].map((tag) => (
               <span key={tag} className="px-5 py-2 rounded-full bg-background border border-border text-muted-foreground text-sm font-medium hover:border-primary hover:text-primary transition-colors cursor-default">
                 {tag}
               </span>
