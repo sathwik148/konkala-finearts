@@ -1,0 +1,21 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and cinematic effects"
+  "react-router-dom": "Routing requested in implementation notes instead of wouter"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod integration for forms"
+  "zod": "Schema validation for forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without style conflicts"
+
+images:
+  - path: "artifacts/konkala-fine-arts/public/images/brush-texture-bg.png"
+    description: "Elegant abstract warm cream and terracotta watercolor brush strokes background, subtle and light"
+    aspect_ratio: "16:9"
+  - path: "artifacts/konkala-fine-arts/public/images/paint-splash-accent.png"
+    description: "Artistic splash of deep navy and terracotta paint on transparent or cream background, high quality"
+    aspect_ratio: "16:9"
+
+notes:
+  - Frontend only application with no backend API available
+  - Forms use React Hook Form + Zod but simulate submission with toasts
+  - Routing strictly uses react-router-dom

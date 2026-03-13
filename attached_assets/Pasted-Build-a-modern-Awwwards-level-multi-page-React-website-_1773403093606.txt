@@ -1,0 +1,494 @@
+Build a **modern Awwwards-level multi-page React website for an art academy called "Konkala Fine Arts" located in Madhapur, Hyderabad**.
+
+Use inspiration from:
+
+https://www.justdial.com/Hyderabad/Konkala-Fine-Arts-Near-Axis-Bank-Atm-Balaji-Grand-Bazar-Madhapur/040PXX40-XX40-161126110940-Z2L1_BZDET
+
+The website must feel like a **creative digital art studio and interactive gallery experience**.
+
+The academy teaches:
+
+Drawing
+Painting
+Music (Carnatic Vocal, Guitar, Keyboard, Piano, Violin, Flute)
+Pottery
+Dance
+
+The website must feel **immersive, artistic, elegant, and modern**.
+
+---
+
+# TECH STACK
+
+Build using:
+
+React (Vite)
+Tailwind CSS
+React Router
+Framer Motion
+
+Advanced animation systems:
+
+GSAP ScrollTrigger
+Three.js
+WebGL particles
+
+---
+
+# VISUAL STYLE
+
+Create an **Awwwards-style artistic design**.
+
+Use:
+
+canvas textures
+paint splashes
+brush stroke masks
+artistic gradients
+soft shadows
+creative typography
+
+---
+
+# COLOR PALETTE
+
+Background → #F8F5F0
+Primary → #C56A3B
+Secondary → #1B2A41
+Accent → #D4A373
+
+---
+
+# WEBSITE STRUCTURE
+
+Create **7 pages**:
+
+Home
+About
+Programs
+Gallery
+Workshops
+Admissions
+Contact
+
+Ensure the website is fully responsive.
+
+---
+
+# NAVIGATION
+
+Create a **modern sticky navbar**.
+
+Features:
+
+logo on left
+menu links on right
+mobile hamburger menu
+animated hover underline
+scroll color change
+
+Use **React Router navigation**.
+
+Implement **ScrollToTop behavior**.
+
+---
+
+# HERO SECTION — CINEMATIC ART STUDIO
+
+Create a **beautiful cinematic hero section**.
+
+Concept:
+
+Visitors feel like they **enter a creative art studio environment**.
+
+Background environment:
+
+large canvas paintings
+paint brushes and palettes
+wooden floor studio
+musical instruments
+art sculptures
+sunlight through windows
+
+Add animated elements:
+
+floating paint particles
+floating music particles
+soft light rays
+parallax studio layers
+
+---
+
+# 🎵 MUSIC PARTICLE SYSTEM
+
+Create **music note particles**.
+
+Icons:
+
+🎵
+🎶
+🎼
+
+Behavior:
+
+spawn randomly in hero
+float upward slowly
+rotate slightly
+fade out
+
+When mouse moves:
+
+particles swirl around cursor
+particles follow cursor slightly
+
+Use **Three.js particle system**.
+
+---
+
+# 🖌 PAINT STROKE ANIMATIONS
+
+Use **brush stroke animations** across the website.
+
+Examples:
+
+hero title appears using paint stroke mask
+section transitions use brush wipe animation
+buttons reveal with brush swipe
+
+Use:
+
+SVG masks
+Framer Motion
+GSAP timelines
+
+---
+
+# 🌊 LIQUID SCROLL TRANSITIONS
+
+Create **Awwwards-style liquid page transitions**.
+
+Use smooth morphing shapes between sections.
+
+Examples:
+
+paint splash transition
+liquid gradient wipe
+wave reveal animation
+
+Use:
+
+GSAP morph animations
+clip-path transitions
+
+Scroll interactions:
+
+sections reveal with fluid motion
+elements move slightly in parallax
+
+---
+
+# HOME PAGE CONTENT
+
+Sections:
+
+Hero Section
+About Preview
+Programs Overview
+Student Artwork Showcase
+Workshops Preview
+Testimonials
+Call To Join
+
+---
+
+# ABOUT PAGE CONTENT
+
+Sections:
+
+Academy Introduction
+Mission
+Vision
+Creative Philosophy
+Student Growth Journey
+Community Impact
+Timeline
+
+Timeline example:
+
+2013 – Academy established
+2016 – Expanded music training
+2018 – First student exhibition
+2022 – 1000+ students trained
+
+---
+
+# IMAGE PROMPTS — ABOUT PAGE
+
+Generate at least **4 images**.
+
+Prompt examples:
+
+1
+
+art academy classroom with students learning drawing, art boards and pencils, warm lighting, creative environment, ultra detailed, 8k
+
+2
+
+professional art teacher guiding students in painting class, colorful canvas artwork around studio, realistic photography
+
+3
+
+fine arts academy interior with paintings displayed on walls, modern creative learning space, cinematic lighting
+
+4
+
+students practicing art and sketching together in creative studio environment, warm atmosphere
+
+---
+
+# PROGRAMS PAGE CONTENT
+
+Sections:
+
+Drawing & Sketching
+Painting
+Music Training
+Dance Training
+Pottery & Clay Art
+
+Explain course content, skills taught, and learning outcomes.
+
+---
+
+# IMAGE PROMPTS — PROGRAMS PAGE
+
+Minimum **4 images**.
+
+1
+
+student drawing portrait sketch on paper with pencil, detailed shading, art studio lighting
+
+2
+
+artist painting colorful acrylic artwork on canvas in art studio
+
+3
+
+music class with students playing guitar, keyboard and violin, warm studio lighting
+
+4
+
+bharatanatyam dance class practice with traditional costumes and graceful posture
+
+---
+
+# GALLERY PAGE
+
+Create **masonry style art gallery**.
+
+Categories:
+
+Paintings
+Sketches
+Dance Performances
+Music Sessions
+Workshops
+
+Add hover zoom animation.
+
+---
+
+# IMAGE PROMPTS — GALLERY PAGE
+
+Minimum **4 images**.
+
+1
+
+colorful student paintings displayed in gallery wall exhibition
+
+2
+
+pencil portrait sketches on drawing board in art studio
+
+3
+
+bharatanatyam dance performance stage with classical costume
+
+4
+
+music class rehearsal with guitar and keyboard practice
+
+---
+
+# WORKSHOPS PAGE
+
+Show upcoming workshops:
+
+Weekend Painting Workshop
+Creative Sketching Bootcamp
+Beginner Guitar Workshop
+Kids Art Camp
+
+Also display past events.
+
+---
+
+# IMAGE PROMPTS — WORKSHOPS PAGE
+
+Minimum **4 images**.
+
+1
+
+art workshop with students painting together in studio environment
+
+2
+
+creative sketching workshop classroom with students drawing
+
+3
+
+music workshop with guitar training session
+
+4
+
+children art camp with colorful painting activities
+
+---
+
+# ADMISSIONS PAGE
+
+Explain enrollment process.
+
+Sections:
+
+Why Join Konkala Fine Arts
+Who Can Join
+Learning Levels
+Admission Process
+
+Add modern admission form.
+
+Fields:
+
+Full Name
+Age
+Email
+Phone
+Course Selection
+Message
+
+---
+
+# IMAGE PROMPTS — ADMISSIONS PAGE
+
+Minimum **4 images**.
+
+1
+
+young student holding paintbrush proudly in art studio
+
+2
+
+creative learning environment with students practicing art
+
+3
+
+music student practicing keyboard in academy classroom
+
+4
+
+art mentor guiding student in drawing session
+
+---
+
+# CONTACT PAGE
+
+Include:
+
+academy address in Madhapur Hyderabad
+phone number
+email address
+Google map embed
+contact form
+
+Add welcoming message encouraging visitors to visit the academy.
+
+---
+
+# IMAGE PROMPTS — CONTACT PAGE
+
+Minimum **4 images**.
+
+1
+
+fine arts academy building exterior with creative signage
+
+2
+
+art studio interior with colorful artwork on walls
+
+3
+
+students and teachers interacting in creative learning space
+
+4
+
+modern creative studio environment with art supplies
+
+---
+
+# FOOTER
+
+Include:
+
+academy description
+quick navigation links
+course links
+contact information
+social icons
+
+Message:
+
+"Inspiring creativity through music and fine arts."
+
+---
+
+# COMPONENT STRUCTURE
+
+Create reusable components.
+
+Examples:
+
+Navbar
+HeroSection
+MusicParticles
+PaintStrokeAnimation
+LiquidTransition
+ProgramCards
+GalleryGrid
+WorkshopCards
+TestimonialSlider
+AdmissionForm
+ContactForm
+Footer
+
+---
+
+# FINAL OUTPUT
+
+Generate a **complete production-ready React project** with:
+
+Vite setup
+Tailwind CSS styling
+React Router navigation
+ScrollToTop behavior
+Framer Motion animations
+GSAP liquid scroll transitions
+Three.js music particles
+paint stroke animations
+fully responsive layout
+
+Ensure project runs with:
+
+npm install
+npm run dev
