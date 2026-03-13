@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react"
 import { Link, useLocation } from "react-router-dom"
 import { motion, AnimatePresence } from "framer-motion"
-import { Menu, X, Palette } from "lucide-react"
+import { Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const navLinks = [
@@ -35,24 +35,23 @@ export function Navbar() {
       <header
         className={cn(
           "fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out px-4 sm:px-6 lg:px-12",
-          isScrolled ? "py-4 bg-background/90 backdrop-blur-md shadow-sm" : "py-6 bg-transparent"
+          isScrolled ? "py-3 bg-white/95 backdrop-blur-md shadow-sm" : "py-5 bg-transparent"
         )}
       >
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 z-50 group">
-            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground transition-transform group-hover:rotate-12">
-              <Palette size={20} />
-            </div>
-            <span className={cn(
-              "font-display font-bold text-xl tracking-tight transition-colors",
-              isScrolled ? "text-foreground" : "text-foreground md:text-white mix-blend-difference"
-            )}>
-              Konkala Fine Arts
-            </span>
+          <Link to="/" className="flex items-center z-50 group">
+            <img
+              src={`${import.meta.env.BASE_URL}images/logo.png`}
+              alt="Konkala Fine Arts"
+              className={cn(
+                "transition-all duration-300 object-contain",
+                isScrolled ? "h-14 brightness-0" : "h-16"
+              )}
+            />
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-7">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path
               return (
@@ -61,9 +60,9 @@ export function Navbar() {
                   to={link.path}
                   className={cn(
                     "relative font-medium text-sm tracking-wide transition-colors",
-                    isScrolled 
-                      ? (isActive ? "text-primary" : "text-foreground hover:text-primary") 
-                      : (isActive ? "text-primary" : "text-foreground md:text-white/90 md:hover:text-white mix-blend-difference")
+                    isScrolled
+                      ? (isActive ? "text-primary" : "text-foreground hover:text-primary")
+                      : (isActive ? "text-primary" : "text-white/90 hover:text-white")
                   )}
                 >
                   {link.name}
@@ -81,21 +80,21 @@ export function Navbar() {
             <Link
               to="/admissions"
               className={cn(
-                "px-5 py-2 rounded-full font-medium text-sm transition-all duration-300",
-                isScrolled 
-                  ? "bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-md hover:-translate-y-0.5" 
-                  : "bg-white text-foreground hover:bg-white/90 hover:shadow-lg hover:-translate-y-0.5"
+                "px-5 py-2.5 rounded-full font-semibold text-sm transition-all duration-300",
+                isScrolled
+                  ? "bg-primary text-white hover:bg-primary/90 hover:shadow-md hover:-translate-y-0.5"
+                  : "bg-white text-secondary hover:bg-white/90 hover:shadow-lg hover:-translate-y-0.5"
               )}
             >
-              Admissions
+              Admissions Open
             </Link>
           </nav>
 
           {/* Mobile Menu Toggle */}
           <button
             className={cn(
-              "md:hidden z-50 p-2 rounded-md",
-              isScrolled ? "text-foreground" : "text-foreground"
+              "md:hidden z-50 p-2 rounded-md transition-colors",
+              isScrolled ? "text-foreground" : "text-white"
             )}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
@@ -112,25 +111,31 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 bg-background pt-24 px-6 pb-6 flex flex-col md:hidden"
+            className="fixed inset-0 z-40 bg-white pt-24 px-6 pb-6 flex flex-col md:hidden"
           >
-            <nav className="flex flex-col gap-6 text-center">
+            <div className="flex justify-center mb-8">
+              <img
+                src={`${import.meta.env.BASE_URL}images/logo.png`}
+                alt="Konkala Fine Arts"
+                className="h-20 object-contain brightness-0"
+              />
+            </div>
+            <nav className="flex flex-col gap-5 text-center">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
                   className={cn(
-                    "text-2xl font-display",
+                    "text-2xl font-display py-2 border-b border-border/40",
                     location.pathname === link.path ? "text-primary italic" : "text-foreground"
                   )}
                 >
                   {link.name}
                 </Link>
               ))}
-              <div className="h-px w-12 bg-border mx-auto my-4" />
               <Link
                 to="/admissions"
-                className="bg-primary text-primary-foreground py-4 rounded-xl text-lg font-medium"
+                className="mt-4 bg-primary text-white py-4 rounded-xl text-lg font-semibold"
               >
                 Enroll Now
               </Link>
