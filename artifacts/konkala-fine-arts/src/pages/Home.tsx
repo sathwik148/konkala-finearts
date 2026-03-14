@@ -72,77 +72,161 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* ─── CINEMATIC HERO ─── */}
-      <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden bg-secondary">
+      <section className="relative h-screen min-h-[700px] flex items-center overflow-hidden bg-[#0f1a2b]">
+
+        {/* Studio background image */}
         <div
-          className="absolute inset-0 z-0 bg-cover bg-center opacity-35"
-          style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=2000&auto=format&fit=crop)' }}
+          className="absolute inset-0 z-0 bg-cover bg-center"
+          style={{
+            backgroundImage: 'url(https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?q=80&w=2000&auto=format&fit=crop)',
+            opacity: 0.22,
+          }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 via-secondary/40 to-secondary/80 z-0" />
+
+        {/* Woman with paintbrush on right */}
+        <div className="absolute right-0 bottom-0 h-full w-1/2 z-[2] pointer-events-none hidden md:block">
+          <div
+            className="w-full h-full bg-cover bg-bottom"
+            style={{
+              backgroundImage: 'url(https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop)',
+              maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 25%, black 60%, black 100%)',
+              WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.6) 25%, black 60%, black 100%)',
+              opacity: 0.45,
+            }}
+          />
+        </div>
+
+        {/* Warm left-to-right vignette */}
+        <div className="absolute inset-0 z-[3]" style={{
+          background: 'linear-gradient(to right, rgba(15,26,43,0.92) 0%, rgba(15,26,43,0.75) 45%, rgba(15,26,43,0.3) 75%, transparent 100%)'
+        }} />
+        {/* Bottom vignette */}
+        <div className="absolute bottom-0 left-0 right-0 h-48 z-[3]" style={{
+          background: 'linear-gradient(to top, rgba(15,26,43,0.9) 0%, transparent 100%)'
+        }} />
+
+        {/* Warm golden studio light ray from top-right */}
+        <div className="absolute top-0 right-1/3 w-[600px] h-[700px] z-[2] pointer-events-none opacity-30"
+          style={{
+            background: 'radial-gradient(ellipse at 70% 0%, rgba(212,163,115,0.5) 0%, transparent 70%)',
+          }}
+        />
+
+        {/* Particle canvas */}
         <HeroParticleCanvas />
 
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-12 text-center">
+        {/* Framer Motion floating art badges */}
+        {[
+          { emoji: '♪', x: '62%', y: '15%', delay: 0.5, size: 'text-3xl' },
+          { emoji: '🎨', x: '74%', y: '28%', delay: 1.2, size: 'text-2xl' },
+          { emoji: '♫', x: '58%', y: '55%', delay: 0.8, size: 'text-4xl' },
+          { emoji: '🖌️', x: '80%', y: '42%', delay: 1.6, size: 'text-2xl' },
+          { emoji: '✦', x: '68%', y: '72%', delay: 2.0, size: 'text-xl text-accent' },
+          { emoji: '◈', x: '85%', y: '65%', delay: 0.3, size: 'text-xl text-primary' },
+        ].map((item, i) => (
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="inline-flex items-center gap-2 mb-6 px-5 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm text-white/90 font-medium tracking-wide text-sm"
+            key={i}
+            className={`absolute z-[5] pointer-events-none ${item.size} select-none`}
+            style={{ left: item.x, top: item.y }}
+            initial={{ opacity: 0, scale: 0.3, y: 20 }}
+            animate={{
+              opacity: [0, 0.75, 0.55, 0.75],
+              scale: [0.3, 1, 0.95, 1],
+              y: [20, 0, -8, 0],
+            }}
+            transition={{
+              delay: item.delay,
+              duration: 4,
+              repeat: Infinity,
+              repeatType: 'mirror',
+              ease: 'easeInOut',
+            }}
           >
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            Admissions Open — Madhapur, Hyderabad
+            {item.emoji}
           </motion.div>
+        ))}
 
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.4 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-6 leading-[1.05]"
-          >
-            Where Art Meets<br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary italic">
-              Soul & Passion
-            </span>
-          </motion.h1>
+        {/* Main content — LEFT aligned */}
+        <div className="relative z-[6] max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 w-full">
+          <div className="max-w-2xl">
 
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.65 }}
-            className="max-w-2xl mx-auto text-lg md:text-xl text-white/70 mb-10 leading-relaxed"
-          >
-            Konkala Fine Arts is Hyderabad's premier academy for Fine Arts, Classical Music and Pottery — nurturing creative souls since 2013.
-          </motion.p>
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+              className="inline-flex items-center gap-2 mb-4 px-5 py-2 rounded-full border border-white/15 bg-white/8 backdrop-blur-md text-white/85 font-medium tracking-widest text-xs uppercase"
+            >
+              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+              Admissions Open — Madhapur, Hyderabad
+            </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.85 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
-          >
-            <Link to="/programs">
-              <Button size="lg" className="rounded-full w-full sm:w-auto text-base h-14 px-10 shadow-xl shadow-primary/30">
-                Explore Programs
-              </Button>
-            </Link>
-            <Link to="/admissions">
-              <Button variant="outline" size="lg" className="rounded-full w-full sm:w-auto h-14 px-10 border-black bg-black text-white hover:bg-black/80 backdrop-blur-sm">
-                Apply Now <ArrowRight size={16} className="ml-2" />
-              </Button>
-            </Link>
-          </motion.div>
+            <motion.h1
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="text-5xl md:text-6xl lg:text-[4.8rem] font-display font-bold text-white mb-4 leading-[1.05]"
+            >
+              Where Art<br />Meets{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-[#F4C87E] to-primary italic">
+                Soul & Passion
+              </span>
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.8, delay: 0.35 }}
+              className="text-base md:text-lg text-white/65 mb-6 leading-relaxed max-w-xl"
+            >
+              Hyderabad's premier creative academy for Fine Arts, Classical Music and Pottery — where imagination becomes mastery, and every brushstroke tells a story.
+            </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.5 }}
+              className="flex flex-col sm:flex-row items-start gap-4"
+            >
+              <Link to="/programs">
+                <Button size="lg" className="rounded-full w-full sm:w-auto text-base h-14 px-10 shadow-xl shadow-primary/40 bg-primary hover:bg-primary/90">
+                  Explore Programs
+                </Button>
+              </Link>
+              <Link to="/admissions">
+                <Button variant="outline" size="lg" className="rounded-full w-full sm:w-auto h-14 px-10 border-2 border-black bg-black text-white hover:bg-black/80">
+                  Apply Now <ArrowRight size={16} className="ml-2" />
+                </Button>
+              </Link>
+            </motion.div>
+
+            {/* Quick discipline pills */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.65, duration: 0.8 }}
+              className="mt-6 flex flex-wrap gap-2"
+            >
+              {['Fine Arts', 'Painting', 'Music', 'Guitar', 'Carnatic Vocal', 'Pottery'].map((tag, i) => (
+                <span key={tag} className="px-4 py-1.5 rounded-full text-xs font-medium bg-white/10 border border-white/20 text-white/70 backdrop-blur-sm">
+                  {tag}
+                </span>
+              ))}
+            </motion.div>
+          </div>
         </div>
 
         {/* Scroll cue */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 1.6, duration: 1 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+          transition={{ delay: 0.9, duration: 1 }}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-[6]"
         >
-          <span className="text-xs font-medium uppercase tracking-widest text-white/40">Scroll</span>
+          <span className="text-xs font-medium uppercase tracking-widest text-white/35">Scroll</span>
           <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
-            className="w-px h-10 bg-gradient-to-b from-white/30 to-transparent"
+            className="w-px h-10 bg-gradient-to-b from-white/25 to-transparent"
           />
         </motion.div>
       </section>
